@@ -1,3 +1,6 @@
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mlamo/hands-on-astro-statistics/HEAD)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+
 **Authors:** Sonia El Hedri and Mathieu Lamoureux, APC/CNRS
 
 This repository was initially prepared in the context of the [ACME Neutrino Astronomy Bootcamp](https://acme-nu-astro.sciencesconf.org/). It is organised by the ACME project, funded from the European Union's Horizon Europe Research and Innovation programme under Grant Agreement No 101131928.
